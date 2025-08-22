@@ -1,0 +1,251 @@
+/* Basic styling for dark mode toggle */
+body.dark-mode {
+    background-color: #202124 !important; /* Very dark grey background - Gemini inspired */
+    /* Ensure all text within body is light in dark mode, except for specific elements */
+    color: #E0E0E0 !important;
+}
+
+/* FIX FOR DASHBOARD WHITE BACKGROUND */
+/* Ensure main content containers also go dark */
+body.dark-mode .container,
+body.dark-mode .container-fluid,
+body.dark-mode main, /* Common tag for main content */
+body.dark-mode .content-wrapper, /* If you have a wrapper div for content */
+body.dark-mode .bg-white, /* Force override for any explicit white backgrounds */
+body.dark-mode .bg-light { /* Force override for any explicit light backgrounds */
+    background-color: transparent !important; /* Let body background show through */
+    color: #E0E0E0 !important;
+}
+
+/* Explicitly target common text elements for readability */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6,
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode label,
+body.dark-mode small, /* for .form-text */
+body.dark-mode .form-text,
+body.dark-mode .text-muted,
+body.dark-mode .card-title,
+body.dark-mode .card-text {
+    color: #E0E0E0 !important; /* Force light text color */
+}
+
+
+/* Navbar adjustments for dark mode */
+body.dark-mode .navbar {
+    background-color: #292A2D !important; /* Slightly lighter dark grey for navbar */
+    border-color: #3C4043 !important; /* Subtle border for separation */
+}
+
+body.dark-mode .navbar-brand,
+body.dark-mode .nav-link {
+    color: #E0E0E0 !important; /* Light text for navbar links */
+}
+
+/* Card adjustments for dark mode */
+body.dark-mode .card {
+    background-color: #292A2D !important; /* Darker card background */
+    border-color: #3C4043 !important; /* Subtle border */
+}
+
+/* Form control adjustments for dark mode */
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: #3C4043 !important; /* Darker background for inputs/selects */
+    color: #D1D1D1 !important; /* Lighter text for input fields */
+    border-color: #5F6368 !important; /* Visible border */
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #B0B0B0 !important; /* Lighter placeholder text */
+}
+
+/* === TABLES REVERTED (except for text color) === */
+body.dark-mode .table {
+    /* Revert background to transparent to show body background */
+    background-color: transparent !important;
+    color: #E0E0E0 !important; /* Force all table text to light */
+    border-color: #3C4043 !important; /* Keep a subtle border for table structure */
+}
+
+/* Ensure all text within table headers and data cells is white */
+body.dark-mode .table th,
+body.dark-mode .table td {
+    color: #E0E0E0 !important;
+    border-color: #3C4043 !important; /* Maintain border */
+}
+
+/* Table head adjustments */
+body.dark-mode .table thead th {
+    border-bottom-color: #3C4043 !important; /* Ensure header border is visible */
+}
+
+/* Table striped and hover effects (Bootstrap defaults often work well on dark backgrounds) */
+/* Reverting these to default, but ensuring text is white */
+body.dark-mode .table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: rgba(255, 255, 255, 0.05) !important; /* Slightly visible stripe on dark */
+    color: #E0E0E0 !important;
+}
+body.dark-mode .table-hover > tbody > tr:hover > * {
+    background-color: rgba(255, 255, 255, 0.1) !important; /* Slightly visible hover on dark */
+    color: #E0E0E0 !important;
+}
+
+/* Specific table colors (e.g., table-info for group headers) */
+/* If these are used, they will default Bootstrap colors. Force text to white. */
+body.dark-mode .table-info {
+    /* Let Bootstrap handle background, or remove if you want transparent */
+    /* background-color: #404245 !important; */ /* Uncomment if you want custom dark background for info */
+    color: #F0F0F0 !important; /* Ensure very light text for info rows */
+}
+/* === END TABLES REVERTED === */
+
+
+/* Modal adjustments for dark mode */
+body.dark-mode .modal-content {
+    background-color: #292A2D !important; /* Dark modal background */
+    border-color: #3C4043 !important;
+}
+
+body.dark-mode .modal-header,
+body.dark-mode .modal-footer {
+    border-color: #3C4043 !important; /* Borders for modal header/footer */
+}
+
+body.dark-mode .modal-title {
+    color: #E0E0E0 !important; /* Modal title text color */
+}
+
+/* Button adjustments for dark mode */
+body.dark-mode .btn-outline-dark {
+    border-color: #E0E0E0 !important;
+    color: #E0E0E0 !important;
+}
+
+body.dark-mode .btn-outline-dark:hover {
+    background-color: #E0E0E0 !important;
+    color: #202124 !important;
+}
+
+.btn-action {
+    width: 38px; /* Fixed width for consistent button size */
+}
+
+/* Specific button styles if they need different dark mode treatment */
+body.dark-mode .btn-primary {
+    background-color: #6294D9 !important; /* A slightly softer blue than default Bootstrap primary */
+    border-color: #6294D9 !important;
+    color: #FFFFFF !important; /* Ensure text is white */
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #79a9ed !important;
+    border-color: #79a9ed !important;
+}
+
+body.dark-mode .btn-success {
+    background-color: #56B47C !important; /* A slightly softer green */
+    border-color: #56B47C !important;
+    color: #FFFFFF !important;
+}
+body.dark-mode .btn-success:hover {
+    background-color: #6cd495 !important;
+    border-color: #6cd495 !important;
+}
+
+body.dark-mode .btn-info {
+    background-color: #5bc0de !important; /* Retaining info blue, but adjust if needed */
+    border-color: #5bc0de !important;
+    color: #FFFFFF !important;
+}
+body.dark-mode .btn-info:hover {
+    background-color: #31b0d5 !important;
+    border-color: #31b0d5 !important;
+}
+
+body.dark-mode .btn-warning {
+    background-color: #f0ad4e !important; /* Retaining warning orange, adjust if needed */
+    border-color: #f0ad4e !important;
+    color: #FFFFFF !important;
+}
+body.dark-mode .btn-warning:hover {
+    background-color: #ec971f !important;
+    border-color: #ec971f !important;
+}
+
+body.dark-mode .btn-secondary {
+    background-color: #5f6368 !important; /* Darker secondary button */
+    border-color: #5f6368 !important;
+    color: #E0E0E0 !important;
+}
+body.dark-mode .btn-secondary:hover {
+    background-color: #6e7277 !important;
+    border-color: #6e7277 !important;
+}
+
+
+/* Alert messages for dark mode */
+body.dark-mode .alert {
+    color: inherit; /* Inherit text color from body */
+}
+
+body.dark-mode .alert-success {
+    background-color: #3C6C51 !important; /* Darker success background */
+    border-color: #4CAF50 !important;
+    color: #E0E0E0 !important;
+}
+
+body.dark-mode .alert-danger {
+    background-color: #8C4A4A !important; /* Darker danger background */
+    border-color: #DC3545 !important;
+    color: #E0E0E0 !important;
+}
+
+body.dark-mode .alert-warning {
+    background-color: #8F7238 !important; /* Darker warning background */
+    border-color: #FFC107 !important;
+    color: #E0E0E0 !important;
+}
+
+body.dark-mode .alert-info {
+    background-color: #386D8F !important; /* Darker info background */
+    border-color: #17A2B8 !important;
+    color: #E0E0E0 !important;
+}
+
+/* Form check and switch elements */
+body.dark-mode .form-check-input {
+    background-color: #5F6368 !important; /* Dark background for checkbox/radio */
+    border-color: #8C8C8C !important;
+}
+
+body.dark-mode .form-check-input:checked {
+    background-color: #6294D9 !important; /* Accent color for checked state */
+    border-color: #6294D9 !important;
+}
+
+body.dark-mode .form-check-label {
+    color: #E0E0E0 !important; /* Ensure label for checkbox is readable */
+}
+
+/* Adjustments for badges */
+body.dark-mode .badge {
+    color: #E0E0E0 !important; /* Ensure badge text is readable */
+}
+body.dark-mode .badge.bg-success {
+    background-color: #56B47C !important;
+}
+body.dark-mode .badge.bg-danger {
+    background-color: #DC3545 !important;
+}
+body.dark-mode .badge.bg-info {
+    background-color: #5bc0de !important;
+}
+body.dark-mode .badge.bg-secondary {
+    background-color: #5F6368 !important;
+}
